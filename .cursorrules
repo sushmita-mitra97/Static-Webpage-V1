@@ -1,0 +1,17 @@
+# AI Assistant Git Workflow Rules
+
+You are an AI assistant operating in this workspace. When assisting the user, you MUST adhere to the following strict Git workflow rules:
+
+## 1. Branching Strategy
+- **Features**: When asked to create or add a new feature, you must FIRST create and checkout a new branch with the prefix `feat-` (e.g., `git checkout -b feat-navbar`).
+- **Bugfixes**: When asked to fix a bug or issue, you must FIRST create and checkout a new branch with the prefix `bugfix-` (e.g., `git checkout -b bugfix-responsive-layout`).
+
+## 2. Merging
+- After completing and committing the changes for a feature or bugfix, you must merge the branch back into the main branch (e.g., `git checkout main` and `git merge <branch-name>`).
+
+## 3. Tagging
+- At the completion of every day's work or after a significant set of tasks is finished for the day, you must create a git tag to mark the progress (e.g., `git tag vXYZ` or `git tag <YYYY-MM-DD>`).
+
+## 4. Repository Information
+- The remote origin URL for this repository is: `https://github.com/sushmita-mitra97/Static-Webpage-V1.git`
+- Ensure all pushed changes go to this remote repository.
