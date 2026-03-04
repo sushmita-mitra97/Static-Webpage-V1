@@ -9,18 +9,19 @@
     --bg-dark: #121212;
     --bg-card: #1e1e1e;
     --bg-lighter: #2a2a2a;
-    
-    --accent-primary: #f97316; /* Safety Orange */
+
+    --accent-primary: #f97316;
+    /* Safety Orange */
     --accent-hover: #ea580c;
-    
+
     --text-primary: #ffffff;
     --text-secondary: #9ca3af;
     --text-muted: #6b7280;
-    
+
     /* Typography */
     --font-heading: 'Outfit', sans-serif;
     --font-body: 'Inter', sans-serif;
-    
+
     /* Effects */
     --transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
     --shadow-soft: 0 10px 30px rgba(0, 0, 0, 0.5);
@@ -35,17 +36,34 @@ body {
     overflow-x: hidden;
 }
 
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
     font-family: var(--font-heading);
 }
 
-.font-outfit { font-family: var(--font-heading); }
-.font-inter { font-family: var(--font-body); }
+.font-outfit {
+    font-family: var(--font-heading);
+}
 
-.text-accent { color: var(--accent-primary) !important; }
-.bg-accent { background-color: var(--accent-primary) !important; }
+.font-inter {
+    font-family: var(--font-body);
+}
 
-.tracking-wide { letter-spacing: 0.1em; }
+.text-accent {
+    color: var(--accent-primary) !important;
+}
+
+.bg-accent {
+    background-color: var(--accent-primary) !important;
+}
+
+.tracking-wide {
+    letter-spacing: 0.1em;
+}
 
 /* Buttons */
 .btn-primary {
@@ -57,7 +75,8 @@ h1, h2, h3, h4, h5, h6 {
     transition: var(--transition);
 }
 
-.btn-primary:hover, .btn-primary:focus {
+.btn-primary:hover,
+.btn-primary:focus {
     background-color: var(--accent-hover);
     border-color: var(--accent-hover);
     transform: translateY(-2px);
@@ -96,7 +115,7 @@ h1, h2, h3, h4, h5, h6 {
     background-color: rgba(18, 18, 18, 0.95);
     padding-top: 15px !important;
     padding-bottom: 15px !important;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.5);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
 }
 
 .navbar-brand {
@@ -118,7 +137,8 @@ h1, h2, h3, h4, h5, h6 {
     transition: var(--transition);
 }
 
-.nav-link:hover, .nav-link.active {
+.nav-link:hover,
+.nav-link.active {
     color: var(--text-primary) !important;
 }
 
@@ -133,7 +153,8 @@ h1, h2, h3, h4, h5, h6 {
     transition: var(--transition);
 }
 
-.nav-link:hover::after, .nav-link.active::after {
+.nav-link:hover::after,
+.nav-link.active::after {
     width: 100%;
 }
 
@@ -150,7 +171,8 @@ h1, h2, h3, h4, h5, h6 {
 .hero {
     min-height: 100vh;
     position: relative;
-    background-image: url('https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?q=80&w=2070&auto=format&fit=crop');
+    /* Rubber manufacturing machinery image */
+    background-image: url('https://images.unsplash.com/photo-1581092583537-20d51b4b4f1b?q=80&w=2070&auto=format&fit=crop');
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
@@ -164,7 +186,7 @@ h1, h2, h3, h4, h5, h6 {
     width: 100%;
     height: 100%;
     /* Gradient overlay for industrial look */
-    background: linear-gradient(135deg, rgba(18,18,18,0.95) 0%, rgba(18,18,18,0.7) 100%);
+    background: linear-gradient(135deg, rgba(18, 18, 18, 0.95) 0%, rgba(18, 18, 18, 0.7) 100%);
     z-index: 0;
 }
 
@@ -192,9 +214,22 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 @keyframes bounce {
-    0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
-    40% { transform: translateY(-15px); }
-    60% { transform: translateY(-7px); }
+
+    0%,
+    20%,
+    50%,
+    80%,
+    100% {
+        transform: translateY(0);
+    }
+
+    40% {
+        transform: translateY(-15px);
+    }
+
+    60% {
+        transform: translateY(-7px);
+    }
 }
 
 /* Section Dividers */
@@ -244,7 +279,7 @@ h1, h2, h3, h4, h5, h6 {
 .product-overlay {
     position: absolute;
     inset: 0;
-    background: linear-gradient(to top, rgba(18,18,18,0.9), transparent);
+    background: linear-gradient(to top, rgba(18, 18, 18, 0.9), transparent);
     display: flex;
     align-items: flex-end;
     justify-content: center;
@@ -284,7 +319,8 @@ h1, h2, h3, h4, h5, h6 {
     background-color: var(--bg-dark);
 }
 
-.contact-card, .info-card {
+.contact-card,
+.info-card {
     background-color: var(--bg-card);
     border: 1px solid rgba(255, 255, 255, 0.05);
 }
@@ -305,9 +341,9 @@ h1, h2, h3, h4, h5, h6 {
     color: var(--text-muted);
 }
 
-.form-floating > .form-control:focus ~ label,
-.form-floating > .form-control:not(:placeholder-shown) ~ label,
-.form-floating > .form-select ~ label {
+.form-floating>.form-control:focus~label,
+.form-floating>.form-control:not(:placeholder-shown)~label,
+.form-floating>.form-select~label {
     color: var(--accent-primary);
 }
 
@@ -327,8 +363,9 @@ h1, h2, h3, h4, h5, h6 {
         padding: 20px;
         border-radius: 8px;
         margin-top: 15px;
-        border: 1px solid rgba(255,255,255,0.05);
+        border: 1px solid rgba(255, 255, 255, 0.05);
     }
+
     .experience-badge {
         bottom: 20px;
         right: 20px;
